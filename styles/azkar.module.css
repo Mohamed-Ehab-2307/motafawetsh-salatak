@@ -1,0 +1,131 @@
+/* styles/azkar.module.css */
+.page {
+  min-height: 100vh;
+  padding: 40px 18px;
+  background-color: #f7f8f4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.title {
+  color: #00695c;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+/* قائمة الأزرار (الأقسام) */
+.buttonContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 520px;
+  align-items: center;
+}
+
+.categoryButton {
+  background-color: #00796b;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 22px;
+  cursor: pointer;
+  font-weight: 600;
+  width: 100%;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.06);
+  transition: transform .18s ease, background-color .18s ease;
+}
+.categoryButton:hover { transform: translateY(-4px); background-color: #00584b; }
+
+@media (min-width: 720px) {
+  .buttonContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    max-width: 880px;
+  }
+  .categoryButton { width: auto; min-width: 180px; }
+}
+
+.sectionWrap {
+  width: 100%;
+  max-width: 980px;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sectionHeader { width: 100%; display:flex; flex-direction: column; align-items: center; gap: 8px; margin-bottom: 8px; }
+.sectionHeader h2 { color: #005f52; margin: 0; font-size: 1.4rem; }
+.searchInput {
+  width: 100%;
+  max-width: 520px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e6ede9;
+  outline: none;
+  font-size: 0.98rem;
+}
+
+.cards {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+
+@media (min-width: 820px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 18px;
+  text-align: right;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.cardText {
+  color: #1f2937;
+  font-size: 1.05rem;
+  line-height: 1.9;
+  margin: 0;
+}
+
+.repeat {
+  margin-top: 10px;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.backButton {
+  background-color: #0d9488;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(13,148,136,0.12);
+}
+.backButton:hover { background-color: #0a7a71; }
+
+.homeLink {
+  color: #0d9488;
+  font-weight: 700;
+}
